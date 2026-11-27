@@ -1,0 +1,162 @@
+{
+  "reviewedOn": "2026-11-27",
+  "assets": {
+    "neighbors": {
+      "src": "/images/eight-neighbors.png",
+      "width": 720,
+      "height": 480,
+      "alt": "A center clue 2 with two mines among all eight surrounding squares, including diagonals.",
+      "caption": "Original rule illustration: a clue counts mines in all eight neighboring squares, including diagonals. M marks a mine; dots mark other neighbors (only the center clue is shown).",
+      "source": "generate-editorial-images.mjs; images/eight-neighbors.svg",
+      "rights": "Original Endlessweep explanatory artwork; project-authorized publication",
+      "kind": "diagram"
+    },
+    "pattern": {
+      "src": "/images/pattern-121.png",
+      "width": 720,
+      "height": 480,
+      "alt": "A complete 1-2-1 boundary proves the outer two covered squares are mines and the middle square is safe.",
+      "caption": "Original deduction diagram: these are the only three covered neighbors of the 1-2-1 clues. The outer squares are mines and the middle is safe. Extra covered neighbors can invalidate this deduction.",
+      "source": "generate-editorial-images.mjs; images/pattern-121.svg",
+      "rights": "Original Endlessweep explanatory artwork; project-authorized publication",
+      "kind": "diagram"
+    },
+    "equal": {
+      "src": "/images/equal-choices.png",
+      "width": 720,
+      "height": 480,
+      "alt": "Two complete 2 by 2 endgames with revealed bottom clues 1 and 1; either top square can hold the single remaining mine.",
+      "caption": "Original 50/50 example: in this complete 2 × 2 endgame, one mine remains above two revealed 1s. Both arrangements satisfy every clue and the mine total. Two covered squares on a larger board are not automatically a 50/50.",
+      "source": "generate-editorial-images.mjs; images/equal-choices.svg",
+      "rights": "Original Endlessweep explanatory artwork; project-authorized publication",
+      "kind": "diagram"
+    },
+    "chord": {
+      "src": "/images/verified-chord.png",
+      "width": 720,
+      "height": 480,
+      "alt": "A revealed 2 surrounded by two correctly flagged mines and six safe neighbors.",
+      "caption": "Original chord illustration: only when both flags are correct are the other six neighbors safe. Matching the flag count alone does not verify their positions; a wrong flag can cause a loss.",
+      "source": "generate-editorial-images.mjs; images/verified-chord.svg",
+      "rights": "Original Endlessweep explanatory artwork; project-authorized publication",
+      "kind": "diagram"
+    },
+    "density": {
+      "src": "/images/mine-density.png",
+      "width": 720,
+      "height": 480,
+      "alt": "Mine density comparison: Beginner 10 of 81 squares, 12.3 percent; Intermediate 40 of 256, 15.6 percent; Expert 99 of 480, 20.6 percent.",
+      "caption": "Original comparison using standard board sizes. Bars show the fraction of all squares containing mines, on the same 0–100% scale. Board-wide density is not the probability of an individual square after clues are revealed.",
+      "source": "generate-editorial-images.mjs; images/mine-density.svg",
+      "rights": "Original Endlessweep explanatory artwork; project-authorized publication",
+      "kind": "diagram"
+    },
+    "opening": {
+      "src": "/images/classic-opening.jpg",
+      "width": 960,
+      "height": 610,
+      "alt": "Actual Endlessweep Beginner 9 by 9 board after the protected center opening, with revealed clues and covered squares.",
+      "caption": "Actual Endlessweep Beginner opening, captured on 27 November 2026 from seed 123456 with first square 40 (zero-based). This is an example board, not a guaranteed opening for every game.",
+      "source": "Browser capture of local baseline 96cc59f; /?level=beginner&seed=123456&first=40; viewport 1280×900; unretouched crop x160 y195 w960 h610",
+      "rights": "Screenshot of the project's own running interface; project-authorized publication",
+      "kind": "screenshot"
+    }
+  },
+  "fallback": "opening",
+  "pages": {
+    "how-to-play-minesweeper": {
+      "asset": "neighbors",
+      "heading": "The goal"
+    },
+    "how-to-flag-minesweeper": {
+      "asset": "neighbors",
+      "heading": "When is a mine proven?"
+    },
+    "minesweeper-beginner-mistakes": {
+      "asset": "neighbors",
+      "heading": "3. Counting only horizontal and vertical neighbors"
+    },
+    "minesweeper-glossary": {
+      "asset": "neighbors",
+      "heading": "Clue"
+    },
+    "minesweeper-patterns": {
+      "asset": "pattern",
+      "heading": "What are Minesweeper number patterns?"
+    },
+    "minesweeper-strategy": {
+      "asset": "pattern",
+      "heading": "Use overlapping clues"
+    },
+    "minesweeper-cheat-sheet": {
+      "asset": "pattern",
+      "heading": "Common patterns"
+    },
+    "minesweeper-logic": {
+      "asset": "pattern",
+      "heading": "Treat covered neighbors as sets"
+    },
+    "how-to-win-minesweeper": {
+      "asset": "pattern",
+      "heading": "4. Compare overlapping clues"
+    },
+    "minesweeper-no-guessing-mode": {
+      "asset": "pattern",
+      "heading": "No-guess does not mean easy"
+    },
+    "minesweeper-50-50": {
+      "asset": "equal",
+      "heading": "What is a true 50/50?"
+    },
+    "minesweeper-guessing": {
+      "asset": "equal",
+      "heading": "What is a 50/50 in Minesweeper?"
+    },
+    "minesweeper-chord": {
+      "asset": "chord",
+      "heading": "A simple example"
+    },
+    "minesweeper-controls": {
+      "asset": "chord",
+      "heading": "How chord click works"
+    },
+    "minesweeper-speed": {
+      "asset": "chord",
+      "heading": "Use chord clicks carefully"
+    },
+    "minesweeper-difficulty": {
+      "asset": "density",
+      "heading": "Standard Minesweeper board sizes"
+    },
+    "minesweeper-mine-density": {
+      "asset": "density",
+      "heading": "What is mine density?"
+    },
+    "minesweeper-first-click": {
+      "asset": "opening",
+      "heading": "A practical Endlessweep opening"
+    }
+  },
+  "gaps": {
+    "": "Live game is the primary content; generic social screenshot only. Capture mode-specific states when instructions change, without adding a duplicate image before play.",
+    "minesweeper-mobile": "Needs a real mobile Reveal/Flag control screenshot after touch-device verification; desktop opening is only social fallback.",
+    "windows-95-minesweeper": "Needs a verifiable historical screenshot with redistribution rights; do not substitute a fabricated classic interface.",
+    "minesweeper-statistics": "Needs explicitly identified demo records captured from the real app; do not fabricate performance results.",
+    "minesweeper-solver": "Needs a real input-to-result example checked against an independently solved board; no invented confidence values.",
+    "minesweeper-practice": "Needs a real exercise capture placed after the interactive trainer; no fabricated mastery certificate.",
+    "minesweeper-guides": "Directory links already provide direct navigation; use a real exercise overview only if it helps select a guide.",
+    "game-modes": "Capture each mode when documenting a concrete comparison; no generic diagram pretending to show differences.",
+    "endless-minesweeper": "Needs actual panning/frontier screenshot; retain playable board first.",
+    "easy-minesweeper": "Needs actual Mini/Easy opening, rather than presenting a Beginner screenshot as Easy.",
+    "daily-minesweeper": "Needs dated real daily/calendar capture; avoid implying fabricated streaks.",
+    "zen-minesweeper": "Needs real continuing-after-mistake capture.",
+    "custom-minesweeper": "Needs real custom setup capture with valid dimensions.",
+    "time-attack-minesweeper": "Needs real timed run capture; no invented scores.",
+    "no-guess-minesweeper": "Needs actual verified mode capture; classic opening is not proof of no-guess verification.",
+    "minesweeper-unblocked": "No image can demonstrate network-policy bypass; generic social screenshot only.",
+    "about": "No useful original team/project photograph available; text and navigation suffice.",
+    "contact": "Contact instructions need no decorative image.",
+    "privacy": "Policy text needs no decorative image.",
+    "terms": "Policy text needs no decorative image."
+  }
+}

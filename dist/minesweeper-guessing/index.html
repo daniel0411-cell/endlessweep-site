@@ -9,7 +9,7 @@
 <style>
 :root{--ink:#182230;--muted:#64748b;--line:#d8e0ea;--blue:#2563eb;--panel:#fff;--safe:#dcfce7;--risk:#fee2e2}*{box-sizing:border-box}body{margin:0;background:#eef3f8;color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 28px,820px);margin:auto;padding:30px 0 50px}header,footer{text-align:center}h1{margin:0 0 8px;font-size:clamp(28px,6vw,44px);line-height:1.15}header p,footer{color:var(--muted)}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:18px 0}a{color:var(--blue);font-weight:700;text-decoration:none}.cta{display:inline-block;padding:10px 15px;border-radius:7px;background:var(--blue);color:#fff}.content{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px}h2{margin:26px 0 7px;font-size:23px}h2:first-child{margin-top:0}.note{padding:12px 14px;background:#f1f5f9;border-left:3px solid var(--blue)}.example{display:grid;grid-template-columns:repeat(2,64px);gap:5px;width:max-content;margin:14px auto}.cell{display:grid;place-items:center;width:64px;height:52px;border:1px solid var(--line);background:var(--risk);font-weight:800}.cell.safe{background:var(--safe)}ul,ol{padding-left:22px}@media(max-width:520px){.content{padding:18px}}
 </style>
-</head>
+<meta name="robots" content="max-image-preview:large"><meta property="og:image" content="https://endlessweep.com/images/equal-choices.png"><meta property="og:image:width" content="720"><meta property="og:image:height" content="480"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Two complete 2 by 2 endgames with revealed bottom clues 1 and 1; either top square can hold the single remaining mine."><meta name="twitter:image" content="https://endlessweep.com/images/equal-choices.png"><meta name="twitter:image:alt" content="Two complete 2 by 2 endgames with revealed bottom clues 1 and 1; either top square can hold the single remaining mine."><style id="editorial-image-css">.editorial-image{margin:24px auto;max-width:720px;text-align:left}.editorial-image img{display:block;width:100%;height:auto;max-width:100%;border-radius:8px}.editorial-image figcaption{margin-top:10px;font-size:14px;line-height:1.55;color:#526174;overflow-wrap:anywhere}@media print{.editorial-image{break-inside:avoid}}</style></head>
 <body><main>
 <header><h1>Minesweeper Guessing and Probability</h1><p>Make sure the board is truly uncertain before you take a risk.</p><nav><a class="cta" href="/">Play Minesweeper</a><a href="/minesweeper-strategy/">Strategy</a><a href="/minesweeper-patterns/">Patterns</a></nav></header>
 <article class="content">
@@ -22,6 +22,9 @@
 
 <h2>What is a 50/50 in Minesweeper?</h2>
 <p>A true 50/50 has two covered candidates, exactly one remaining mine among them, and no other clue that distinguishes the candidates. Both mine placements satisfy every visible number, so each square has the same risk.</p>
+<!-- editorial-image:start --><figure class="editorial-image"><img src="/images/equal-choices.png" width="720" height="480" alt="Two complete 2 by 2 endgames with revealed bottom clues 1 and 1; either top square can hold the single remaining mine." loading="lazy" decoding="async"><figcaption>Original 50/50 example: in this complete 2 × 2 endgame, one mine remains above two revealed 1s. Both arrangements satisfy every clue and the mine total. Two covered squares on a larger board are not automatically a 50/50.</figcaption></figure><!-- editorial-image:end -->
+
+
 <div class="example" aria-label="Two equally likely covered squares"><span class="cell">50%</span><span class="cell">50%</span></div>
 <p>Pattern recognition cannot solve a true 50/50. If another unopened region exists, solve it first. Otherwise, either choice is equally supported by the visible information.</p>
 
@@ -41,5 +44,5 @@
 </article>
 <footer><p>Apply the checklist on a real board, then review uncertain losses.</p><a class="cta" href="/">Play Free Minesweeper</a><nav><a href="/minesweeper-controls/">Controls</a><a href="/minesweeper-strategy/">Strategy and Tips</a><a href="/minesweeper-patterns/">Number Patterns</a></nav></footer>
 </main>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Minesweeper Guessing: Probability, 50/50s and No-Guess Play","description":"Learn when Minesweeper requires a guess and how to compare uncertain moves.","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://endlessweep.com/minesweeper-guessing/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Minesweeper Guessing: Probability, 50/50s and No-Guess Play","description":"Learn when Minesweeper requires a guess and how to compare uncertain moves.","inLanguage":"en","mainEntityOfPage":"https://endlessweep.com/minesweeper-guessing/","image":{"@type":"ImageObject","url":"https://endlessweep.com/images/equal-choices.png","width":720,"height":480}}</script>
 </body></html>
